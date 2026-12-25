@@ -24,4 +24,4 @@ Limitry adds sub-millisecond local policy guardrails, velocity circuit breakers,
 
 ---
 
-*Public repositories in `limitry` are synced and released automatically by the Limitry Release App.*
+*Built by [Omsome](https://omsome.com). Public repositories in `limitry` are synced and released automatically by the Limitry Release App.*
