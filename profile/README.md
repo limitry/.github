@@ -19,6 +19,7 @@ Limitry adds sub-millisecond local policy guardrails, velocity circuit breakers,
 - **Website:** [https://limitry.com](https://limitry.com)
 - **Documentation:** [https://limitry.com/docs/](https://limitry.com/docs/)
 - **Developer Console:** [https://app.limitry.com](https://app.limitry.com)
+- **X:** [@limitryhq](https://x.com/limitryhq)
 - **Security:** See [SECURITY.md](../SECURITY.md) or email [security@limitry.com](mailto:security@limitry.com)
 
 ---
